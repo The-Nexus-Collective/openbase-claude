@@ -1,7 +1,7 @@
 {
   "name": "openbase-remote",
   "displayName": "OpenBase Remote",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Describe a web app for your team. Build and test it in a 24-hour OpenBase.one project, then try it in your browser without an OpenBase account.",
   "author": {
     "name": "OpenBase.one",
