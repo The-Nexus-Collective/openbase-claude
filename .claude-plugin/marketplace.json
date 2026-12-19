@@ -10,6 +10,12 @@
       "source": "./plugins/openbase",
       "description": "Describe an app, test it in an isolated 24-hour OpenBase.one project and keep the tested source without demo records.",
       "category": "development"
+    },
+    {
+      "name": "openbase-remote",
+      "source": "./plugins/openbase-remote",
+      "description": "Preview: build and test an app without a local checkout. Requires the OpenBase.one remote builder to be enabled.",
+      "category": "development"
     }
   ]
 }
