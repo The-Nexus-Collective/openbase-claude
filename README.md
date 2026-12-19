@@ -10,13 +10,15 @@ See the [plugin guide](plugins/openbase/README.md) for prerequisites, data handl
 /openbase:build
 ```
 
-## Remote edition (preview)
+## Remote edition for Claude chat and Claude Code
 
-[OpenBase Remote](plugins/openbase-remote/README.md) uses an isolated hosted
-project instead of a folder on your computer. This edition is for the Claude
-Directory. It is not live yet: it needs the remote builder enabled on
-`https://build.openbase.one/builder/mcp`. Use the local edition above for now.
-The two editions do not share projects. Use only one at a time.
+[OpenBase Remote](plugins/openbase-remote/README.md) builds and tests your app
+in an isolated 24-hour project with no local copy. In Claude chat, add
+`https://build.openbase.one/builder/mcp` as a custom connector. In Claude Code,
+install `openbase-remote` from this marketplace. Follow the
+[connection guide](plugins/openbase-remote/README.md#connect-once) to approve
+the request in your browser. The two editions do not share projects. Use only
+one at a time.
 
 ## Verify a checkout
 
@@ -39,8 +41,6 @@ claude plugin validate --strict .
 claude plugin validate --strict --profile directory plugins/openbase-remote
 ```
 
-Before release, test both Claude clients against the live server, including
-approval, editing, tests, browser preview and takeover. In the
-[developer portal](https://claude.ai/directory/manage), submit the server URL
-as an MCP connector and `plugins/openbase-remote` as the plugin bundle from
-the same organization. The portal runs additional checks.
+These checks don't exercise the hosted builder or establish directory approval.
+See the [Claude directory submission guide](SUBMISSION.md) for the connector
+listing, real-client tests and separate plugin bundle submission.

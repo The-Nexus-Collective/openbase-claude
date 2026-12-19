@@ -13,8 +13,9 @@
     },
     {
       "name": "openbase-remote",
+      "displayName": "OpenBase Remote",
       "source": "./plugins/openbase-remote",
-      "description": "Preview: build and test an app without a local checkout. Requires the OpenBase.one remote builder to be enabled.",
+      "description": "Describe a web app for your team. Build and test it in a 24-hour OpenBase.one project, then try it in your browser without an OpenBase account.",
       "category": "development"
     }
   ]

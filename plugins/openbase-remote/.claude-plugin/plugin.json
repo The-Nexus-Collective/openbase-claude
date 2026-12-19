@@ -1,11 +1,18 @@
 {
   "name": "openbase-remote",
-  "version": "1.0.0",
-  "description": "Build a web app in an isolated 24-hour OpenBase.one project, try it in your browser and keep the tested version. No local development tools required.",
+  "displayName": "OpenBase Remote",
+  "version": "1.0.1",
+  "description": "Describe a web app for your team. Build and test it in a 24-hour OpenBase.one project, then try it in your browser without an OpenBase account.",
   "author": {
-    "name": "OpenBase.one"
+    "name": "OpenBase.one",
+    "email": "support@openbase.one"
   },
   "homepage": "https://openbase.one",
+  "repository": "https://github.com/The-Nexus-Collective/openbase-claude",
+  "documentationUrl": "https://github.com/The-Nexus-Collective/openbase-claude/blob/main/plugins/openbase-remote/README.md",
+  "supportUrl": "https://openbase.one/en/pricing#support",
+  "privacyPolicyUrl": "https://openbase.one/en/privacy",
+  "termsOfServiceUrl": "https://openbase.one/en/terms",
   "license": "LicenseRef-Proprietary",
   "icon": "./.claude-plugin/icon.png",
   "keywords": ["openbase", "web-apps", "prototyping", "testing"]
