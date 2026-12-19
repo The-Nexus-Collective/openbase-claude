@@ -1,0 +1,8 @@
+{
+  "output": "dist",
+  "spa": false,
+  "contracts": {
+    "asks": [],
+    "calls": []
+  }
+}

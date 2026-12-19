@@ -1,0 +1,32 @@
+---
+description: OpenBase.one app conventions — data model, backend actions, frontend hooks, tests and platform limits
+alwaysApply: true
+---
+
+# OpenBase.one app
+
+Read `AGENTS.md` first. It is the authoritative guide for this repository.
+
+- The data model lives only in `openbase.app.ts`. Change it there, then use it via `@openbase/app-sdk`.
+- Backend logic goes into actions in `server/index.ts` (`defineAction(app, { description, effect, input }, async (input, ctx) => ...)`).
+  Data access only via `ctx.db`. No `fetch`, no Node built-ins, no secrets — the build rejects them.
+- The UI is one client among several (assistant, tests, API). What must always hold lives in the manifest or
+  in an action; the frontend shows records and calls actions and transitions. Records change only through
+  actions unless their collection declares `writes: 'direct'`.
+- UI is built only from `@openbase/app-sdk/ui` components; pages are registered in `mountApp` in
+  `src/main.tsx`, the shell draws navigation, theme and URL. No HTML elements or CSS outside `src/canvas/`.
+- App UI runs without a browser on the phone: no `document`, `window`, `localStorage`, `navigator`, `fetch` or `react-dom` outside `src/canvas/`; the build names the SDK way for each.
+  Data via `useCollection`, `useAction`, `useMe` from `@openbase/app-sdk/react`.
+- Models (text, images, video) only via `ctx.ai` in server code, with the model ids declared in `models`
+  in `defineApp`; pick them with `openbase ai-models` and read `openbase guide models`.
+- The public web only via `ctx.web` (search, read a page) in server code with `services: ['web']`;
+  read `openbase guide web`.
+- Free-form drawing goes into a `<Canvas>` (`src/canvas/`, `mountCanvas`), with normal components around it.
+- Every feature gets a test in `tests/` using `createTestClient(app)`.
+- Each person's assistant uses the app without screens: every screen capability has a described action, write
+  actions return the new state, a read action describes the current state. Try every scenario with
+  `openbase ask "…"` in the person's words and fix what the steps show (`openbase guide assistant`).
+- Loop: `npm run typecheck` → `git commit` → `openbase deploy` (push + wait for checks) →
+  `openbase test` → fix → `openbase publish` (only when asked to publish).
+- If a build or test fails, read `openbase logs` / `openbase logs --test` and fix the cause.
+  If the `openbase` MCP server is available, use its tools for status, logs and test results.

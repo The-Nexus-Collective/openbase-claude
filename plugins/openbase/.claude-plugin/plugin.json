@@ -1,0 +1,24 @@
+{
+  "name": "openbase",
+  "version": "1.0.1",
+  "description": "Describe an app, test it in an isolated 24-hour OpenBase.one project and keep the tested source without demo records.",
+  "author": {
+    "name": "OpenBase.one"
+  },
+  "homepage": "https://openbase.one",
+  "license": "LicenseRef-Proprietary",
+  "icon": "./.claude-plugin/icon.png",
+  "network": {
+    "hosts": [
+      "build.openbase.one",
+      "registry.npmjs.org"
+    ]
+  },
+  "keywords": [
+    "openbase",
+    "web-apps",
+    "prototyping",
+    "testing",
+    "mcp"
+  ]
+}

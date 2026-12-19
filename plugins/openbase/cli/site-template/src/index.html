@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>__APP_NAME__</title>
+    <meta name="description" content="__APP_NAME__" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="top">
+      <a class="brand" href="./">__APP_NAME__</a>
+      <nav>
+        <a href="./">Home</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <h1>__APP_NAME__</h1>
+        <p>A free, independent website. Edit this file, or rebuild it with any framework — the platform only builds and hosts it.</p>
+      </section>
+
+      <section id="contact" class="contact">
+        <h2>Contact</h2>
+        <!--
+          Posts to the OpenWebsite contact endpoint, which is mounted at /_ow/
+          on this site's own domain. It needs no key and no CORS. Remove this
+          form if the site has no OpenWebsite contact collection.
+        -->
+        <form id="contact-form" method="post" action="/_ow/api/v1/submitContact">
+          <label>Name <input name="name" required /></label>
+          <label>Email <input name="email" type="email" required /></label>
+          <label>Message <textarea name="message" rows="4" required></textarea></label>
+          <button type="submit">Send</button>
+          <p class="form-note" hidden></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="bottom">
+      <small>© <span id="year"></span> __APP_NAME__</small>
+      <button type="button" id="privacy-choices" hidden>Privacy choices</button>
+    </footer>
+
+    <!-- The consent helper the platform serves on this site's address: read and set the visitor's consent. -->
+    <script src="/__openbase/consent.js"></script>
+    <script src="./main.js"></script>
+  </body>
+</html>

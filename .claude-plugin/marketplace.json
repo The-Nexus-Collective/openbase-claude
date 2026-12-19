@@ -1,0 +1,15 @@
+{
+  "name": "openbase-claude",
+  "description": "Build, test and keep web apps with OpenBase.one and Claude Code.",
+  "owner": {
+    "name": "OpenBase.one"
+  },
+  "plugins": [
+    {
+      "name": "openbase",
+      "source": "./plugins/openbase",
+      "description": "Describe an app, test it in an isolated 24-hour OpenBase.one project and keep the tested source without demo records.",
+      "category": "development"
+    }
+  ]
+}

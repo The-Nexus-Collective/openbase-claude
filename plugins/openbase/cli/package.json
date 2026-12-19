@@ -1,0 +1,22 @@
+{
+  "name": "@openbase/cli",
+  "version": "0.33.5",
+  "description": "Build, test and publish OpenBase.one apps from Cursor, Codex or any terminal.",
+  "type": "module",
+  "license": "MIT",
+  "bin": { "openbase": "./dist/index.js" },
+  "files": ["dist", "template", "site-template"],
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "rm -rf dist template site-template && tsc -p tsconfig.build.json && node scripts/copy-template.mjs",
+    "typecheck": "tsc --noEmit -p tsconfig.build.json"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.3"
+  }
+}

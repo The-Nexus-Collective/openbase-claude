@@ -1,0 +1,22 @@
+{
+  "nav.notes": "Notes",
+  "home.subtitle": "Your first OpenBase.one app",
+  "view.all": "All",
+  "view.open": "Open",
+  "view.done": "Done",
+  "stats.open": "Open",
+  "stats.done": "Done",
+  "stats.total": "Total",
+  "note.new": "New note",
+  "note.title": "Title",
+  "note.placeholder": "What needs doing?",
+  "note.add": "Add note",
+  "note.cancel": "Cancel",
+  "note.done": "Done",
+  "note.open": "Open",
+  "note.markDone": "Mark as done",
+  "note.reopen": "Reopen",
+  "note.delete": "Delete",
+  "empty.title": "No notes yet",
+  "empty.description": "Create your first note to get started."
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "openbase": {
+      "command": "npx",
+      "args": ["--no-install", "openbase", "mcp"]
+    }
+  }
+}

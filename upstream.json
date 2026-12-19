@@ -1,0 +1,10 @@
+{
+  "plugin": {
+    "url": "https://build.openbase.one/claude/openbase-1.0.0.zip",
+    "sha256": "5f6f4e4f0e1cf9a37195f60bd48ea7ef0342e240c0f2d4d4913741fad910f4dc"
+  },
+  "cli": {
+    "url": "https://build.openbase.one/sdk/openbase-cli-0.33.5.tgz",
+    "sha512": "56172f59e3d2f94d94feb687f2f8cb3577be7e51be9cca5169aa0d8a153de03153a0d967c850903d3cbfca388710781f6cd3e429a53074e221874250a91a32de"
+  }
+}

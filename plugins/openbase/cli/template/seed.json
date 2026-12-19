@@ -1,0 +1,6 @@
+{
+  "records": [
+    { "collection": "notes", "data": { "title": "Welcome to your OpenBase.one app", "done": false } },
+    { "collection": "notes", "data": { "title": "Edit src/App.tsx and push", "done": false } }
+  ]
+}

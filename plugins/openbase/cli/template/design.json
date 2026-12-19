@@ -1,0 +1,27 @@
+{
+  "summary": "A shared list of notes for the workspace: everyone can add notes, mark them done and see how many are still open.",
+  "collections": {
+    "notes": {
+      "label": "Notes",
+      "classification": "internal",
+      "fields": {
+        "title": { "type": "string", "required": true, "maxLength": 200, "label": "Title" },
+        "body": { "type": "text", "label": "Body" },
+        "done": { "type": "boolean", "label": "Done" }
+      }
+    }
+  },
+  "actions": {
+    "stats": { "effect": "read", "description": "Counts all, done and open notes" }
+  },
+  "rules": [
+    { "id": "R1", "text": "A note has a title of at most 200 characters.", "enforcedBy": ["notes.title"] }
+  ],
+  "scenarios": [
+    { "id": "S1", "given": "no notes", "when": "a member adds a note and marks it done", "then": "the list shows one done note" },
+    { "id": "S2", "covers": ["stats"], "given": "one done note", "when": "someone asks for the numbers", "then": "total 1, done 1, open 0" },
+    { "id": "S3", "rule": "R1", "expect": "refused", "given": "no notes", "when": "a member adds a note with a 201-character title", "then": "the note is refused" }
+  ],
+  "answers": {},
+  "confirmed": false
+}
