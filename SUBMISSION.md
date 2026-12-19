@@ -96,6 +96,9 @@ the calls in each client, not just Claude's summary.
   and tests (`openbase_apply_changes`). Confirm a real build finishes.
 - [ ] Start `openbase_run_tests`, verify the full result with `openbase_project`,
   read `openbase_log` and check desktop and phone with `openbase_inspect`.
+- [ ] Check a role-protected screen with and without the declared role in
+  `roleGrants`. Confirm `openbase_try` starts with the same fictional examples
+  from `seed.json` and only the roles explicitly requested for that visit.
 - [ ] Open the `openbase_try` link as the selected test person. In another
   chat on the same connection, verify the existing project. Request a change,
   rebuild, retest and try the new version.
