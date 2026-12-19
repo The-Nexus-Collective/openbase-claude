@@ -1,0 +1,12 @@
+{
+  "name": "openbase-remote",
+  "version": "1.0.0",
+  "description": "Build a web app in an isolated 24-hour OpenBase.one project, try it in your browser and keep the tested version. No local development tools required.",
+  "author": {
+    "name": "OpenBase.one"
+  },
+  "homepage": "https://openbase.one",
+  "license": "LicenseRef-Proprietary",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": ["openbase", "web-apps", "prototyping", "testing"]
+}
