@@ -99,6 +99,10 @@ the calls in each client, not just Claude's summary.
 - [ ] On an app with four screens, pass a `paths` list for a screen missing
   from the default check. Verify `pages` includes results for both devices,
   not just an entry in `availablePages`.
+- [ ] Compare `openbase_project`'s `visitInputs` with `openbase_guide`
+  topic `remote-visits`. Inspect a detail page by `$key:` and confirm the
+  expected example opens. Check `phone.floatingActions` for the expected
+  label, enabled state and hit target, then try the action in the preview.
 - [ ] Check a role-protected screen with and without the declared role in
   `roleGrants`. Confirm `openbase_try` starts with the same fictional examples
   from `seed.json` and only the roles explicitly requested for that visit.
